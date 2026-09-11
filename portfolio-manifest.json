@@ -1,0 +1,13 @@
+{
+  "brand": "SANTOSH JAIN",
+  "image_counts": {
+    "Interior": 7,
+    "Exterior": 30,
+    "Landscape": 19,
+    "Industrial": 10,
+    "Product Design": 6,
+    "Floor Plans": 2
+  },
+  "walkthroughs": 2,
+  "resume_present": true
+}
