@@ -8,6 +8,10 @@
     "Product Design": 6,
     "Floor Plans": 2
   },
-  "walkthroughs": 2,
-  "resume_present": true
+  "image_total": 74,
+  "walkthroughs": 3,
+  "walkthrough_ids": ["-09QTCSbxYc", "mjs2H-et5Jk", "zvyY12oU6ik"],
+  "resume_present": true,
+  "resume_path": "assets/resume/Santosh_Kumar_Resume.pdf",
+  "web_images": "assets/web/lg (2200px) and assets/web/sm (960px) — optimised copies; originals untouched in assets/images"
 }

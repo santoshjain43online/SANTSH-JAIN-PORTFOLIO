@@ -1,45 +1,419 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SANTOSH JAIN — Architectural Visualization & Design</title><meta name="description" content="SANTOSH JAIN — Architectural Visualization, Interior Design, Product Design and Cinematic Visual Storytelling."><style>
-:root{--bg:#080808;--fg:#f4f0e9;--muted:#aaa49b;--line:#252525}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
-a{color:inherit;text-decoration:none}.wrap{width:min(1460px,92vw);margin:auto}
-header{position:fixed;z-index:30;top:0;left:0;right:0;background:#080808bd;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:18px;font-weight:800;letter-spacing:.18em}.navlinks{display:flex;gap:28px;font-size:12px;text-transform:uppercase;letter-spacing:.14em}.navlinks a:hover{opacity:.55}
-.hero{min-height:100vh;position:relative;display:flex;align-items:end;padding:145px 0 70px;overflow:hidden}.hero-bg{position:absolute;inset:0;z-index:-2;background-image:linear-gradient(90deg,#080808 3%,#080808b5 38%,#08080820 75%),linear-gradient(0deg,#080808 0%,transparent 60%),url("assets/images/exterior/01-exterior-1.jpeg");background-size:cover;background-position:center;transform:scale(1.015)}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 75% 28%,#fff2,transparent 25%);pointer-events:none}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}.hero h1{font-size:clamp(66px,12vw,180px);line-height:.79;letter-spacing:-.075em;margin:0 0 34px}.hero p{font-size:clamp(19px,2.1vw,29px);line-height:1.34;max-width:850px;margin:0;color:#d3cfc8}.meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:44px;color:#b6b0a7;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.section{padding:105px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.head h2{font-size:clamp(44px,6.4vw,90px);line-height:.84;letter-spacing:-.065em;margin:0}.intro{max-width:450px;color:var(--muted);font-size:16px;line-height:1.65}
-.cats{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}.cat{grid-column:span 4;min-height:360px;position:relative;overflow:hidden;border:1px solid var(--line);background:#111}.cat:nth-child(1),.cat:nth-child(4){grid-column:span 8}.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7;transition:transform .8s,opacity .6s}.cat:hover img{transform:scale(1.065);opacity:.96}.cat:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 18%,#000e 100%)}.cattext{position:absolute;z-index:2;left:27px;right:22px;bottom:24px}.num{color:#c2bdb5;font-size:13px;letter-spacing:.16em;margin-bottom:9px}.cat h3{font-size:clamp(31px,3.3vw,54px);letter-spacing:-.045em;margin:0}.count{margin-top:12px;color:#ddd6ce;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.archive{margin-top:80px}.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:10px}.work{grid-column:span 4;aspect-ratio:4/3;position:relative;overflow:hidden;background:#111;cursor:pointer}.work:nth-child(5n+1){grid-column:span 6}.work img{width:100%;height:100%;object-fit:cover;transition:transform .65s,filter .5s}.work:hover img{transform:scale(1.045);filter:brightness(1.08)}.caption{position:absolute;left:0;right:0;bottom:0;padding:65px 17px 16px;background:linear-gradient(transparent,#000e);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.video{background:#111;border:1px solid var(--line);overflow:hidden}.thumb{aspect-ratio:16/9;position:relative;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .65s}.video:hover img{transform:scale(1.045)}.play{position:absolute;left:22px;bottom:22px;width:64px;height:64px;border:1px solid #fff9;border-radius:50%;display:grid;place-items:center;background:#0009;font-size:21px}.vinfo{padding:22px}.vinfo h3{margin:0 0 8px;font-size:25px}.vinfo span{font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:80px}.bigcopy{font-size:clamp(26px,3.1vw,46px);line-height:1.1;letter-spacing:-.04em}.small{font-size:16px;color:var(--muted);line-height:1.75}.resume{display:inline-block;margin-top:25px;border-bottom:1px solid #fff;padding-bottom:7px;color:#eee}
-.exp{margin-top:52px;border-top:1px solid var(--line)}.row{display:grid;grid-template-columns:170px 1fr 1.35fr;gap:25px;padding:22px 0;border-bottom:1px solid var(--line)}.row span,.row p{color:var(--muted)}.row p{margin:0;line-height:1.5}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:70px}.contact h2{font-size:clamp(60px,9vw,140px);line-height:.79;letter-spacing:-.075em;margin:0}.links{display:flex;flex-direction:column;align-items:flex-start;gap:18px}.links a{font-size:20px;border-bottom:1px solid var(--line);padding-bottom:7px}
-footer{padding:35px 0 55px;display:flex;justify-content:space-between;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.13em}
-.lb{position:fixed;inset:0;z-index:100;background:#000f;display:none;align-items:center;justify-content:center;padding:35px}.lb.open{display:flex}.lb img{max-width:94vw;max-height:90vh;object-fit:contain}.close{position:absolute;right:25px;top:10px;font-size:48px;cursor:pointer}.lbprev,.lbnext{position:absolute;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:58px;line-height:1;padding:10px 18px;cursor:pointer;z-index:2}.lbprev{left:18px}.lbnext{right:18px}.lbprev:hover,.lbnext:hover{opacity:.55}.lbtitle{position:absolute;left:25px;bottom:20px;color:#aaa;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SANTOSH JAIN — Architectural Visualization &amp; Design</title>
+<meta name="description" content="Santosh Jain — Senior 3D Visualization Specialist and Interior Designer. Architectural visualization, interior, landscape, industrial and product design, and architectural walkthroughs.">
+<meta name="theme-color" content="#ededeb">
+<meta property="og:title" content="SANTOSH JAIN — Architectural Visualization &amp; Design">
+<meta property="og:description" content="Photorealistic architectural visualization, interior design, product design and walkthrough animation.">
+<meta property="og:image" content="assets/web/lg/exterior/15-exterior-21.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Cpath d='M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z' fill='%23ededeb'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
 
-@media(max-width:850px){.navlinks{display:none}.cats,.gallery{grid-template-columns:1fr 1fr}.cat,.cat:nth-child(1),.cat:nth-child(4),.work,.work:nth-child(5n+1){grid-column:span 1}.cat{min-height:270px}.about,.contact{grid-template-columns:1fr;gap:35px}.row{grid-template-columns:1fr;gap:8px}.videos{grid-template-columns:1fr}.hero-bg{background-position:58% center}}
+<!-- ============================ NAVIGATION ============================ -->
+<header class="nav" id="nav">
+  <div class="nav-grid">
+    <button class="nav-plus" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 0h6v7h7v6h-7v7H7v-7H0V7h7z"/></svg>
+    </button>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#vision"       data-col="2">Vision</a>
+      <a href="#work"         data-col="4">Work</a>
+      <a href="#walkthroughs" data-col="5">Walkthroughs</a>
+      <a href="#profile"      data-col="6">Profile</a>
+      <a href="#experience"   data-col="7">Experience</a>
+      <a href="#contact"      data-col="8">Contact</a>
+    </nav>
+  </div>
+  <div class="nav-rule"><span class="nav-progress" id="navProgress"></span></div>
+</header>
 
-</style></head><body>
-<header><div class="wrap nav"><a class="brand" href="#top">SANTOSH JAIN</a><nav class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
-<main id="top"><section class="hero wrap"><div class="hero-bg"></div><div><div class="eyebrow">Architectural Visualization · Interior Design · Product Design</div><h1>SANTOSH<br>JAIN</h1><p>Senior 3D Visualization Specialist creating photorealistic spaces, cinematic walkthroughs and design-driven visual stories.</p><div class="meta"><span>15+ Years Experience</span><span>India · Canada · Australia · Switzerland</span></div></div></section>
-<section class="section" id="work"><div class="wrap"><div class="head"><div><div class="eyebrow">Complete visual archive</div><h2>Explore<br>the work</h2></div><div class="intro">Browse the complete portfolio by discipline. Each category is filled with your actual uploaded work.</div></div><div class="cats" id="cats"></div></div></section><div id="galleries"></div>
-<section class="section" id="about"><div class="wrap"><div class="head"><div><div class="eyebrow">Profile</div><h2>About</h2></div></div><div class="about"><div class="bigcopy">Cross-disciplinary visual design across interior design, architectural visualization, product design and AI-powered visual storytelling.</div><div class="small">Senior 3D Visualization Specialist and Interior Designer with 15+ years of experience, focused on photorealistic visualization, immersive walkthrough animation, product concepts and cinematic visual storytelling.<br><a class="resume" href="assets/resume/Santosh_Kumar_Resume.pdf" target="_blank">View / Download Resume →</a></div></div></div></section>
-<section class="section" id="experience"><div class="wrap"><div class="head"><div><div class="eyebrow">Career</div><h2>Experience</h2></div></div><div class="exp"><div class="row"><span>2021 — Present</span><strong>Senior Interior Designer & 3D Visualization Specialist</strong><p>Shree Bhawani Construction · Gulbarga</p></div><div class="row"><span>2012 — 2021</span><strong>Interior Designer & 3D Visualization Designer</strong><p>Kruthi Architectural Consultants · Gulbarga</p></div><div class="row"><span>2009 — 2012</span><strong>3D Designer</strong><p>Creative Media Pulse Pvt. Ltd. · Bangalore</p></div><div class="row"><span>2006 — 2008</span><strong>Graphic Designer</strong><p>Inspire Info Tech · Gulbarga</p></div></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Start a conversation</div><h2>LET'S<br>CREATE.</h2></div><div class="links"><a href="mailto:santoshjain43@gmail.com">santoshjain43@gmail.com</a><a href="tel:+919901204811">+91 99012 04811</a><a href="https://www.instagram.com/santoshjain4343/" target="_blank">Instagram ↗</a><a href="https://www.linkedin.com/in/santosh-jain-21799670" target="_blank">LinkedIn ↗</a><a href="https://www.youtube.com/@JainCreationStudio" target="_blank">YouTube — Jain Creation Studio ↗</a></div></div></div></section></main>
-<footer class="wrap"><span>© SANTOSH JAIN</span><span>Architectural Visualization & Design</span></footer><div class="lb" id="lb"><div class="close" id="close">×</div><button class="lbprev" id="lbprev" type="button" aria-label="Previous image">‹</button><img id="lbi"><button class="lbnext" id="lbnext" type="button" aria-label="Next image">›</button><div class="lbtitle" id="lbt"></div></div><script>
-const D={"interior":[{"src":"assets/images/interior/01-interior01-1.jpeg","name":"INTERIOR01 1"},{"src":"assets/images/interior/02-interior01-2.png","name":"INTERIOR01 2"},{"src":"assets/images/interior/03-interior01-3.jpeg","name":"INTERIOR01 3"},{"src":"assets/images/interior/04-interior01-4.jpeg","name":"INTERIOR01 4"},{"src":"assets/images/interior/05-interior01-5.jpeg","name":"INTERIOR01 5"},{"src":"assets/images/interior/06-interior01-6.jpeg","name":"INTERIOR01 6"},{"src":"assets/images/interior/09-interior01-9.jpeg","name":"INTERIOR01 9"}],"exterior":[{"src":"assets/images/exterior/01-exterior-1.jpeg","name":"EXTERIOR 1"},{"src":"assets/images/exterior/02-exterior-1.png","name":"EXTERIOR 1"},{"src":"assets/images/exterior/04-exterior-11.jpeg","name":"EXTERIOR 11"},{"src":"assets/images/exterior/05-exterior-12.jpeg","name":"EXTERIOR 12"},{"src":"assets/images/exterior/06-exterior-13.jpeg","name":"EXTERIOR 13"},{"src":"assets/images/exterior/07-exterior-14.jpeg","name":"EXTERIOR 14"},{"src":"assets/images/exterior/08-exterior-15.jpeg","name":"EXTERIOR 15"},{"src":"assets/images/exterior/09-exterior-16.jpeg","name":"EXTERIOR 16"},{"src":"assets/images/exterior/10-exterior-17.jpeg","name":"EXTERIOR 17"},{"src":"assets/images/exterior/11-exterior-18.jpeg","name":"EXTERIOR 18"},{"src":"assets/images/exterior/12-exterior-19.jpeg","name":"EXTERIOR 19"},{"src":"assets/images/exterior/13-exterior-2.jpeg","name":"EXTERIOR 2"},{"src":"assets/images/exterior/14-exterior-20.jpeg","name":"EXTERIOR 20"},{"src":"assets/images/exterior/15-exterior-21.jpeg","name":"EXTERIOR 21"},{"src":"assets/images/exterior/16-exterior-22.jpeg","name":"EXTERIOR 22"},{"src":"assets/images/exterior/17-exterior-23.jpeg","name":"EXTERIOR 23"},{"src":"assets/images/exterior/18-exterior-24.jpeg","name":"EXTERIOR 24"},{"src":"assets/images/exterior/19-exterior-25.jpeg","name":"EXTERIOR 25"},{"src":"assets/images/exterior/20-exterior-26.jpeg","name":"EXTERIOR 26"},{"src":"assets/images/exterior/21-exterior-27.jpeg","name":"EXTERIOR 27"},{"src":"assets/images/exterior/23-exterior-29.jpeg","name":"EXTERIOR 29"},{"src":"assets/images/exterior/24-exterior-3.jpeg","name":"EXTERIOR 3"},{"src":"assets/images/exterior/28-exterior-33.jpeg","name":"EXTERIOR 33"},{"src":"assets/images/exterior/29-exterior-34.jpeg","name":"EXTERIOR 34"},{"src":"assets/images/exterior/30-exterior-35.jpeg","name":"EXTERIOR 35"},{"src":"assets/images/exterior/31-exterior-36.jpeg","name":"EXTERIOR 36"},{"src":"assets/images/exterior/33-exterior-5.jpeg","name":"EXTERIOR 5"},{"src":"assets/images/exterior/34-exterior-6.jpeg","name":"EXTERIOR 6"},{"src":"assets/images/exterior/35-exterior-7.jpeg","name":"EXTERIOR 7"},{"src":"assets/images/exterior/36-exterior-8.jpeg","name":"EXTERIOR 8"}],"landscape":[{"src":"assets/images/landscape/01-landscape-1.jpeg","name":"LANDSCAPE 1"},{"src":"assets/images/landscape/02-landscape-10.jpeg","name":"LANDSCAPE 10"},{"src":"assets/images/landscape/03-landscape-11.jpeg","name":"LANDSCAPE 11"},{"src":"assets/images/landscape/05-landscape-13.jpeg","name":"LANDSCAPE 13"},{"src":"assets/images/landscape/07-landscape-15.jpeg","name":"LANDSCAPE 15"},{"src":"assets/images/landscape/08-landscape-16.jpeg","name":"LANDSCAPE 16"},{"src":"assets/images/landscape/09-landscape-17.jpeg","name":"LANDSCAPE 17"},{"src":"assets/images/landscape/11-landscape-19.jpeg","name":"LANDSCAPE 19"},{"src":"assets/images/landscape/12-landscape-2.jpeg","name":"LANDSCAPE 2"},{"src":"assets/images/landscape/13-landscape-20.jpeg","name":"LANDSCAPE 20"},{"src":"assets/images/landscape/15-landscape-22.jpeg","name":"LANDSCAPE 22"},{"src":"assets/images/landscape/16-landscape-23.jpeg","name":"LANDSCAPE 23"},{"src":"assets/images/landscape/17-landscape-3.jpeg","name":"LANDSCAPE 3"},{"src":"assets/images/landscape/18-landscape-4.jpeg","name":"LANDSCAPE 4"},{"src":"assets/images/landscape/19-landscape-5.jpeg","name":"LANDSCAPE 5"},{"src":"assets/images/landscape/20-landscape-6.jpeg","name":"LANDSCAPE 6"},{"src":"assets/images/landscape/21-landscape-7.jpeg","name":"LANDSCAPE 7"},{"src":"assets/images/landscape/22-landscape-8.jpeg","name":"LANDSCAPE 8"},{"src":"assets/images/landscape/23-landscape-9.jpeg","name":"LANDSCAPE 9"}],"industrial":[{"src":"assets/images/industrial/01-industrial-1.jpeg","name":"INDUSTRIAL 1"},{"src":"assets/images/industrial/02-industrial-1.png","name":"INDUSTRIAL 1"},{"src":"assets/images/industrial/03-industrial-10.jpeg","name":"INDUSTRIAL 10"},{"src":"assets/images/industrial/04-industrial-2.jpeg","name":"INDUSTRIAL 2"},{"src":"assets/images/industrial/05-industrial-3.jpeg","name":"INDUSTRIAL 3"},{"src":"assets/images/industrial/06-industrial-4.jpeg","name":"INDUSTRIAL 4"},{"src":"assets/images/industrial/07-industrial-5.jpeg","name":"INDUSTRIAL 5"},{"src":"assets/images/industrial/08-industrial-6.jpeg","name":"INDUSTRIAL 6"},{"src":"assets/images/industrial/09-industrial-7.jpeg","name":"INDUSTRIAL 7"},{"src":"assets/images/industrial/10-industrial-8.jpeg","name":"INDUSTRIAL 8"}],"product-design":[{"src":"assets/images/product-design/02-product-design-1.png","name":"PRODUCT DESIGN 1"},{"src":"assets/images/product-design/03-product-design-2.png","name":"PRODUCT DESIGN 2"},{"src":"assets/images/product-design/04-product-design-3.jpeg","name":"PRODUCT DESIGN 3"},{"src":"assets/images/product-design/05-product-design-3.jpg","name":"PRODUCT DESIGN 3"},{"src":"assets/images/product-design/06-product-design-4.jpeg","name":"PRODUCT DESIGN 4"},{"src":"assets/images/product-design/07-product-design-5.jpeg","name":"PRODUCT DESIGN 5"}],"floor-plans":[{"src":"assets/images/floor-plans/01-floorplan.jpg","name":"FLOORPLAN"},{"src":"assets/images/floor-plans/02-floorplan.png","name":"FLOORPLAN"}]};
-const labels=[["Interior","interior"],["Exterior","exterior"],["Landscape","landscape"],["Industrial","industrial"],["Product Design","product-design"],["Walkthroughs","walkthroughs"],["Floor Plans","floor-plans"]];
-const cats=document.getElementById("cats"),galleries=document.getElementById("galleries");
-labels.forEach((a,i)=>{const[label,f]=a,el=document.createElement("a");el.className="cat";el.href="#"+f;const im=D[f]?.[0]?.src||"";el.innerHTML=(im?`<img src="${im}" loading="lazy" alt="${label}">`:"")+`<div class="cattext"><div class="num">0${i+1}</div><h3>${label}</h3><div class="count">${D[f]?.length||0} works · Explore →</div></div>`;cats.appendChild(el)});
-labels.filter(x=>x[1]!=="walkthroughs").forEach((a,i)=>{const[label,f]=a,items=D[f]||[],s=document.createElement("section");s.className="section archive";s.id=f;s.innerHTML=`<div class="wrap"><div class="head"><div><div class="eyebrow">0${i+1} · ${items.length} works</div><h2>${label}</h2></div><div class="intro">Click any image for a full-screen view.</div></div><div class="gallery">${items.map(x=>`<div class="work" data-src="${x.src}" data-title="${x.name}"><img src="${x.src}" loading="lazy" alt="${x.name}"><div class="caption">${x.name}</div></div>`).join("")}</div></div>`;galleries.appendChild(s)});
-const vids=[{"title": "SB Lake & Garden — Walkthrough", "id": "-09QTCSbxYc"}, {"title": "Architectural Visualization — Walkthrough", "id": "mjs2H-et5Jk"},{"title":"New Walkthrough","id":"zvyY12oU6ik"}],vs=document.createElement("section");vs.className="section archive";vs.id="walkthroughs";vs.innerHTML=`<div class="wrap"><div class="head"><div><div class="eyebrow">07 · Cinematic work</div><h2>Walkthroughs</h2></div><div class="intro">Watch the full architectural walkthroughs on YouTube.</div></div><div class="videos">${vids.map(v=>`<a class="video" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener"><div class="thumb"><img src="https://img.youtube.com/vi/${v.id}/maxresdefault.jpg" alt="${v.title}"><div class="play">▶</div></div><div class="vinfo"><h3>${v.title}</h3><span>Open on YouTube ↗</span></div></a>`).join("")}</div></div>`;galleries.appendChild(vs);
-const lb=document.getElementById("lb"),lbi=document.getElementById("lbi"),lbt=document.getElementById("lbt"),lbprev=document.getElementById("lbprev"),lbnext=document.getElementById("lbnext");
-let lbItems=[],lbIndex=-1;
-function showLightboxItem(index){if(!lbItems.length)return;lbIndex=(index+lbItems.length)%lbItems.length;const item=lbItems[lbIndex];lbi.src=item.dataset.src;lbt.textContent=item.dataset.title;lb.classList.add("open")}
-document.addEventListener("click",e=>{const w=e.target.closest(".work");if(w){const gallery=w.closest(".gallery");lbItems=gallery?[...gallery.querySelectorAll(".work")]:[w];showLightboxItem(lbItems.indexOf(w))}});
-document.getElementById("close").onclick=()=>lb.classList.remove("open");
-lbprev.onclick=e=>{e.stopPropagation();showLightboxItem(lbIndex-1)};
-lbnext.onclick=e=>{e.stopPropagation();showLightboxItem(lbIndex+1)};
-lb.onclick=e=>{if(e.target===lb)lb.classList.remove("open")};
-document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")lb.classList.remove("open");else if(e.key==="ArrowLeft")showLightboxItem(lbIndex-1);else if(e.key==="ArrowRight")showLightboxItem(lbIndex+1)});
+<div class="menu" id="menu" aria-hidden="true" data-lenis-prevent>
+  <nav class="menu-links" aria-label="Menu">
+    <a href="#vision"><span>01</span>Vision</a>
+    <a href="#work"><span>02</span>Work</a>
+    <a href="#archive"><span>03</span>Archive</a>
+    <a href="#walkthroughs"><span>04</span>Walkthroughs</a>
+    <a href="#profile"><span>05</span>Profile</a>
+    <a href="#experience"><span>06</span>Experience</a>
+    <a href="#contact"><span>07</span>Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <a data-email></a>
+    <div class="social" data-social></div>
+  </div>
+</div>
 
-</script></body></html>
+<!-- fixed UI -->
+<button class="invert-btn" id="invertBtn" type="button" aria-pressed="false">Invert colour</button>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<main id="main">
+
+<!-- ============================ 01 HERO ============================ -->
+<section class="hero light" id="top" data-theme="light">
+  <h1 class="logotype" id="heroLogo" aria-label="Santosh Jain">
+    <span class="lt-row" data-fit>SANTOSH&nbsp;JAIN</span>
+  </h1>
+  <div class="nav-slot" aria-hidden="true"></div>
+  <div class="hero-body grid8">
+    <p class="hero-small reveal-line">Architectural visualization.<br>Interior &amp; product design.</p>
+    <p class="hero-statement">
+      <span class="ln"><span>Senior 3D visualization specialist</span></span>
+      <span class="ln"><span>and interior designer, creating</span></span>
+      <span class="ln"><span>photorealistic spaces for 15+ years.</span></span>
+    </p>
+  </div>
+  <svg class="hero-diag" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="8" x2="100" y2="100"/></svg>
+  <div class="hero-foot grid8">
+    <span class="hero-meta">India · Canada · Australia · Switzerland</span>
+    <a class="hero-scroll" href="#vision"><i></i>Scroll to discover</a>
+  </div>
+</section>
+
+<!-- ============================ 02 VISION / STATEMENT ============================ -->
+<section class="statement light" id="vision" data-theme="light">
+  <div class="st-pin">
+    <div class="st-stack st-a" aria-label="Design becomes visible">
+      <span class="w"><span>Design</span></span>
+      <span class="w w2"><span>Becomes</span></span>
+      <span class="w w3 st-key"><span>Visible</span></span>
+    </div>
+    <div class="st-band st-band-top"></div>
+    <div class="st-band st-band-bot"></div>
+    <div class="st-stack st-b" aria-label="Visible before it is built">
+      <span class="w"><span>Visible</span></span>
+      <span class="w w2"><span>Before It</span></span>
+      <span class="w w3"><span>Is Built</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 03 APPROACH (word field → image reveal) ============================ -->
+<section class="approach dark" id="approach" data-theme="dark">
+  <div class="ap-pin">
+    <div class="field" aria-hidden="true">
+      <div class="field-plane" id="fieldPlane"></div>
+    </div>
+    <div class="ap-grid" aria-hidden="true"></div>
+
+    <div class="ap-frame" id="apFrame">
+      <img class="ap-img ap-img-1" src="assets/web/lg/landscape/02-landscape-10.jpg" alt="Aerial night visualization of a lakefront" width="2200" height="1139">
+      <img class="ap-img ap-img-2" src="assets/web/lg/exterior/08-exterior-15.jpg" alt="Night exterior visualization of a domed building" width="2200" height="1225" loading="lazy">
+      <div class="ap-shade"></div>
+    </div>
+    <div class="ap-light" aria-hidden="true"><div class="ap-light-grid"></div></div>
+
+    <div class="ap-slides">
+      <article class="ap-slide" data-i="1">
+        <h2>Photoreal</h2>
+        <p>Conceptual briefs translated into photorealistic visual experiences that support project approvals.</p>
+      </article>
+      <article class="ap-slide" data-i="2">
+        <h2>Immersive</h2>
+        <p>Walkthrough animations that let clients move through a space before it is built.</p>
+      </article>
+      <article class="ap-slide ap-slide-light" data-i="3">
+        <h2>Precise</h2>
+        <p>Space planning, material specification and detailing — resolved with care at every stage.</p>
+      </article>
+    </div>
+    <div class="ap-count"><span>Approach</span><b id="apNum">01</b><i>|</i><span>03</span></div>
+  </div>
+</section>
+
+<!-- ============================ 04 WORK ============================ -->
+<section class="work dark" id="work" data-theme="dark">
+  <div class="collage" aria-hidden="true">
+    <div class="col c1">
+      <figure><img src="assets/web/sm/interior/06-interior01-6.jpg" alt="" loading="lazy" width="792" height="1019"></figure>
+      <figure><img src="assets/web/sm/landscape/18-landscape-4.jpg" alt="" loading="lazy" width="960" height="534"></figure>
+    </div>
+    <div class="col c2">
+      <figure class="tall"><img src="assets/web/sm/exterior/09-exterior-16.jpg" alt="" loading="lazy" width="960" height="534"></figure>
+      <figure><img src="assets/web/sm/interior/03-interior01-3.jpg" alt="" loading="lazy" width="960" height="534"></figure>
+    </div>
+    <div class="col c3">
+      <figure><img src="assets/web/sm/exterior/31-exterior-36.jpg" alt="" loading="lazy" width="960" height="692"></figure>
+      <figure><img src="assets/web/sm/industrial/09-industrial-7.jpg" alt="" loading="lazy" width="960" height="534"></figure>
+      <figure><img src="assets/web/sm/product-design/06-product-design-4.jpg" alt="" loading="lazy" width="576" height="424"></figure>
+    </div>
+  </div>
+
+  <div class="work-title">
+    <h2 class="huge" aria-label="The work"><span class="w"><span>THE</span></span> <span class="w"><span>WORK</span></span></h2>
+  </div>
+
+  <div class="disc" id="disc">
+    <div class="disc-pin">
+      <p class="disc-text" id="discText"></p>
+      <div class="disc-words" id="discWords"></div>
+      <div class="disc-media" id="discMedia"></div>
+      <div class="disc-foot">
+        <button class="disc-open" id="discOpen" type="button">Open archive</button>
+        <div class="disc-count"><span id="discName"></span><b id="discNum">01</b><i>|</i><span id="discTotal">07</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 05 ARCHIVE INDEX ============================ -->
+<section class="index dark" id="archive" data-theme="dark">
+  <div class="index-head grid8">
+    <p class="label">Complete archive</p>
+    <p class="index-note">Every discipline, every image. Select a category to open its full collection.</p>
+  </div>
+  <ol class="index-list" id="indexList"></ol>
+</section>
+
+<!-- ============================ 06 WALKTHROUGHS ============================ -->
+<section class="walk light" id="walkthroughs" data-theme="light">
+  <div class="walk-head">
+    <h2 class="huge-2"><span class="w"><span>Walk</span></span><span class="w"><span>throughs</span></span></h2>
+    <p class="walk-note">Architectural walkthrough animations. Each opens on YouTube in a new tab.</p>
+  </div>
+  <div class="walk-list" id="walkList"></div>
+  <a class="walk-channel u-link" data-youtube target="_blank" rel="noopener noreferrer">Jain Creation Studio on YouTube ↗</a>
+</section>
+
+<!-- ============================ 07 PROFILE ============================ -->
+<section class="profile light" id="profile" data-theme="light">
+  <div class="grid8 profile-top">
+    <p class="label">Profile</p>
+    <p class="profile-statement split-lines">Fifteen years across interior design, architectural visualization, product design and AI-driven visual storytelling.</p>
+  </div>
+
+  <div class="profile-years" aria-label="15 plus years of experience">
+    <span class="py-num">15+</span><span class="py-word">Years</span>
+  </div>
+
+  <div class="grid8 profile-body">
+    <p class="profile-summary">Accomplished design professional with cross-disciplinary expertise spanning interior design, architectural visualization, product design and AI creative direction — transforming conceptual briefs into photorealistic visual experiences, immersive walkthrough animations and AI-powered cinematic content, for residential, commercial and international projects.</p>
+
+    <div class="pcol pc-1">
+      <h3>Disciplines</h3>
+      <ul>
+        <li>Interior Design &amp; Space Planning</li>
+        <li>Architectural Visualization</li>
+        <li>3D Modeling &amp; Photorealistic Rendering</li>
+        <li>Walkthrough Animation Production</li>
+        <li>Product Design &amp; Concept Development</li>
+        <li>Creative Direction &amp; Visual Storytelling</li>
+        <li>Client Consultation &amp; Project Management</li>
+      </ul>
+    </div>
+    <div class="pcol pc-2">
+      <h3>Tools</h3>
+      <ul>
+        <li>Autodesk 3ds Max</li><li>Corona Renderer</li><li>V-Ray</li>
+        <li>AutoCAD</li><li>Lumion</li><li>Adobe Photoshop</li>
+      </ul>
+      <h3>AI</h3>
+      <ul>
+        <li>AI Architectural Visualization</li><li>AI Image &amp; Video Generation</li>
+        <li>Cinematic Storyboarding</li><li>Prompt Engineering</li>
+        <li>AI Creative Automation</li><li>AI-Assisted Concept Design</li>
+      </ul>
+    </div>
+    <div class="pcol pc-3">
+      <h3>Education</h3>
+      <ul>
+        <li>Bachelor of Fine Arts (BFA)<small>Gulbarga University</small></li>
+        <li>Diploma in Interior Design<small>JNAFAU University</small></li>
+        <li>Diploma in Drawing &amp; Painting<small>Hampi University</small></li>
+      </ul>
+      <h3>Résumé</h3>
+      <p class="resume-links">
+        <a class="u-link" data-resume target="_blank" rel="noopener">View PDF ↗</a>
+        <a class="u-link" data-resume download>Download ↓</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="signature">
+    <p class="label">Signature projects</p>
+    <div class="sig-row">
+      <span class="sig-year">2025</span>
+      <h3>Karnataka Republic Day Parade Tableau</h3>
+      <p><b>3D Prototype Designer.</b> Designed the complete 3D prototype for the Karnataka State Republic Day Parade Tableau, featuring the Brahma Jinalaya (Jain Temple).</p>
+    </div>
+    <div class="sig-row">
+      <span class="sig-year">2026</span>
+      <h3>Sitayana</h3>
+      <p><b>AI Creative Director &amp; Visual Storyteller.</b> Conceptualised, storyboarded and produced the AI-generated cinematic trailer ‘Sitayana’.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 08 EXPERIENCE ============================ -->
+<section class="exp dark" id="experience" data-theme="dark">
+  <div class="grid8 exp-head">
+    <p class="label">Experience</p>
+    <p class="exp-note">From graphic design in 2006 to leading interior design and 3D visualization today.</p>
+  </div>
+  <div class="exp-list">
+    <details class="exp-row">
+      <summary><span class="ey">2021 — Present</span><span class="et">Senior Interior Designer &amp;<br>3D Visualization Specialist</span><span class="ec">Shree Bhawani Construction<br>Gulbarga</span><i class="pm" aria-hidden="true"></i></summary>
+      <ul>
+        <li>Lead end-to-end interior design and visualization for residential and commercial developments, managing full project lifecycles.</li>
+        <li>Produce high-quality photorealistic renderings, architectural presentations and walkthrough animations that support stakeholder approvals.</li>
+        <li>Develop design concepts, space-planning solutions and material specifications for diverse project typologies.</li>
+        <li>Pioneered AI-powered design workflows, improving output quality and project delivery timelines.</li>
+        <li>Drive business development through visual presentations for prospective clients and investors.</li>
+      </ul>
+    </details>
+    <details class="exp-row">
+      <summary><span class="ey">2012 — 2021</span><span class="et">Interior Designer &amp;<br>3D Visualization Designer</span><span class="ec">Kruthi Architectural Consultants<br>Gulbarga</span><i class="pm" aria-hidden="true"></i></summary>
+      <ul>
+        <li>Delivered end-to-end visualization solutions for residential, commercial and mixed-use developments over a nine-year tenure.</li>
+        <li>Created detailed 3D models, photorealistic renderings and animated walkthroughs, translating technical drawings into visual experiences.</li>
+        <li>Partnered with architects and clients on design conceptualization, space optimization and material selection.</li>
+        <li>Managed multiple concurrent projects while maintaining quality standards and delivery schedules.</li>
+      </ul>
+    </details>
+    <details class="exp-row">
+      <summary><span class="ey">2009 — 2012</span><span class="et">3D Designer</span><span class="ec">Creative Media Pulse Pvt. Ltd.<br>Bangalore</span><i class="pm" aria-hidden="true"></i></summary>
+      <ul>
+        <li>Developed architectural visualizations and presentation materials for marketing and project approvals.</li>
+        <li>Produced rendering outputs and animation assets within a multidisciplinary creative environment.</li>
+        <li>Enhanced project presentations through advanced rendering techniques and post-production visual effects.</li>
+      </ul>
+    </details>
+    <details class="exp-row">
+      <summary><span class="ey">2006 — 2008</span><span class="et">Graphic Designer</span><span class="ec">Inspire Info Tech<br>Gulbarga</span><i class="pm" aria-hidden="true"></i></summary>
+      <ul>
+        <li>Designed branding, marketing and promotional materials for print and digital platforms.</li>
+        <li>Built a strong foundation in creative design principles, visual communication and client-facing production.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- ============================ 09 WORLDWIDE ============================ -->
+<section class="world dark" id="worldwide" data-theme="dark">
+  <div class="world-pin">
+    <h2 class="world-a">Working</h2>
+    <h2 class="world-b">Worldwide</h2>
+    <svg class="world-map" viewBox="0 0 600 420" aria-hidden="true">
+      <g class="orbits"><ellipse cx="300" cy="210" rx="250" ry="150"/><ellipse cx="300" cy="210" rx="170" ry="100"/><ellipse cx="300" cy="210" rx="90" ry="52"/></g>
+      <g class="links">
+        <line x1="380" y1="240" x2="120" y2="95"/>
+        <line x1="380" y1="240" x2="505" y2="335"/>
+        <line x1="380" y1="240" x2="270" y2="120"/>
+      </g>
+      <g class="nodes">
+        <circle cx="380" cy="240" r="5" class="home"/>
+        <circle cx="120" cy="95" r="3"/><circle cx="505" cy="335" r="3"/><circle cx="270" cy="120" r="3"/>
+      </g>
+      <g class="tags">
+        <text x="392" y="236">India</text>
+        <text x="132" y="91">Canada</text>
+        <text x="517" y="331">Australia</text>
+        <text x="282" y="116">Switzerland</text>
+      </g>
+    </svg>
+    <div class="world-projects">
+      <p class="label">Selected projects</p>
+      <ul>
+        <li><span>Phoenix Exterior Walkthrough</span><em>Canada</em></li>
+        <li><span>Shell Petroleum Visualization</span><em>Australia</em></li>
+        <li><span>Cold Pad Visualization</span><em>Switzerland</em></li>
+        <li><span>Snap Fitness</span><em>India</em></li>
+        <li><span>Palm Apartments</span><em>India</em></li>
+        <li><span>Zonaha Paradise High-Rise</span><em>India</em></li>
+        <li><span>Namokar Tirth</span><em>Nashik, India</em></li>
+      </ul>
+    </div>
+    <p class="world-note">Projects delivered across four countries — India, Canada, Australia and Switzerland.</p>
+  </div>
+</section>
+
+<!-- ============================ 10 PLUS TRANSITION ============================ -->
+<section class="plus dark" id="plusT" aria-hidden="true" data-theme="dark">
+  <div class="plus-pin">
+    <svg class="plus-mark" id="plusMark" viewBox="0 0 30 30"><path d="M10 0h10v10h10v10H20v10H10V20H0V10h10z"/></svg>
+  </div>
+</section>
+
+<!-- ============================ 11 CONTACT ============================ -->
+<section class="contact light" id="contact" data-theme="light">
+  <div class="contact-grid">
+    <a class="talk" data-email-link><span>Let’s Talk</span></a>
+    <div class="cc cc-1">
+      <p class="label">Enquire</p>
+      <a class="cc-big" data-email></a><small>Email</small>
+      <a class="cc-big" data-phone></a><small>Phone</small>
+    </div>
+    <div class="cc cc-2">
+      <p class="label">Based in</p>
+      <p class="cc-big" data-location></p>
+      <p class="label lb2">Résumé</p>
+      <a class="cc-big u-link" data-resume target="_blank" rel="noopener">View / Download PDF ↗</a>
+    </div>
+    <div class="cc cc-3">
+      <p class="label">Follow</p>
+      <div class="social social-lg" data-social></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 12 CLOSING ============================ -->
+<section class="closing light" id="closing" data-theme="light">
+  <div class="cl-pin">
+    <div class="cl-band cl-band-a"></div>
+    <div class="cl-band cl-band-b"></div>
+    <p class="logotype cl-logo" aria-hidden="true"><span class="lt-row" data-fit>SANTOSH&nbsp;JAIN</span></p>
+    <div class="cl-foot grid8">
+      <span>© <span id="year">2026</span> Santosh Jain</span>
+      <span class="cl-mid">Architectural Visualization &amp; Design</span>
+      <a href="#top" class="cl-top">Back to top ↑</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ ARCHIVE VIEW (overlay) ============================ -->
+<div class="archive" id="archiveView" role="dialog" aria-modal="true" aria-labelledby="archTitle" hidden>
+  <div class="arch-bar">
+    <div class="arch-tabs" id="archTabs" role="tablist"></div>
+    <button class="arch-close" id="archClose" type="button" aria-label="Close archive"><span></span><span></span></button>
+  </div>
+  <div class="arch-scroll" id="archScroll" data-lenis-prevent>
+    <header class="arch-head">
+      <p class="label" id="archMeta"></p>
+      <h2 id="archTitle"></h2>
+      <p class="arch-text" id="archText"></p>
+    </header>
+    <div class="arch-grid" id="archGrid"></div>
+    <div class="arch-next" id="archNext"></div>
+  </div>
+</div>
+
+<!-- ============================ LIGHTBOX ============================ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden data-lenis-prevent>
+  <figure class="lb-fig"><img id="lbImg" alt=""></figure>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous image">←</button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next image">→</button>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close viewer"><span></span><span></span></button>
+  <div class="lb-info"><span id="lbTitle"></span><span id="lbCount"></span><a id="lbOrig" target="_blank" rel="noopener">Original file ↗</a></div>
+</div>
+
+<!-- Libraries (GSAP + ScrollTrigger + Lenis). The site still works if they fail to load. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<!-- Site -->
+<script src="js/config.js" defer></script>
+<script src="js/portfolio-data.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
