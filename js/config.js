@@ -38,8 +38,8 @@ window.SITE = {
   // Thumbnails are loaded automatically from YouTube.
   walkthroughs: [
     { id: "-09QTCSbxYc", title: "SB Lake & Garden",  place: "Kalaburagi" },
-    { id: "mjs2H-et5Jk", title: "Namokar Tirth",     place: "Video presentation" },
-    { id: "zvyY12oU6ik", title: "Solapur University", place: "Architectural walkthrough" }
+    { id: "mjs2H-et5Jk", title: "Namokar Tirth ",     place: "Nashik, Maharashtra" },
+    { id: "zvyY12oU6ik", title: "Solapur University", place: "Solapur" }
   ],
 
   /* 5. PORTFOLIO CATEGORIES ----------------------------------------------- */
